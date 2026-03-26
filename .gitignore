@@ -1,0 +1,82 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.db
+*.pidb
+*.psess
+*.vsp
+*.ncrunchsolution
+*.ncrunchproject
+*.sln.docstates
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.ide/
+*.swp
+*.swo
+
+# Rider
+.idea/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+*.nuget.dgspec.json
+
+# Entity Framework
+Migrations/*.Designer.cs
+!Migrations/*.Designer.cs
+
+# Database
+*.mdf
+*.ldf
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+*.txt
+
+# Docker
+docker-compose.override.yml
+
+# Environment
+.env
+appsettings.Development.json
+appsettings.Production.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
